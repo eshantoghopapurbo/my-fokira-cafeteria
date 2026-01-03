@@ -1,0 +1,13 @@
+.card {
+border: 1px solid red;
+background-color:aqua;
+padding: 10px;
+border-radius: 10px;
+}
+
+
+img {
+width: 100px;
+height: 100px;
+
+}
